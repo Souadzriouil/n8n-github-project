@@ -87,7 +87,7 @@ The platform integrates multiple AI orchestration systems and autonomous agents.
 ## 🟢 Dify Workflow
 
 <p align="center">
-  <img src="docs/dify_pipeline.png" width="1000"/>
+  <img src="docs/difypipeline.png" width="1000"/>
 </p>
 
 ---
